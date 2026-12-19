@@ -22,7 +22,7 @@ AI & Data Science graduate (B.E., SIES GST) with backend experience from my SDE 
 
 - Databricks Generative AI Fundamentals
 - HuggingFace LLM Course
-- Research paper published at IEEE ICSCST 2026
+- Research paper published at [IEEE ICSCST 2026](https://ieeexplore.ieee.org/document/11709730)
 
 ## 📫 Connect
 
