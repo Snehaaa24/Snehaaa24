@@ -12,7 +12,7 @@ AI & Data Science graduate (B.E., SIES GST) with backend experience from my SDE 
 
 ## 🚀 Featured Projects
 
-- **[AI Car Recommendation (RAG + MCP Agent)](https://github.com/Snehaaa24/ai-car-recommendation-rag-mcp):** Natural-language used car search with price valuation, built with FastAPI, LangChain, LangGraph, ChromaDB and a Random Forest model. [Live demo](https://ai-car-recommendation-rag-mcp.vercel.app)
+- **[AI Car Recommendation (RAG + MCP Agent)](https://github.com/Snehaaa24/ai-car-recommendation-rag-mcp):** Natural-language used car search with price valuation, built with FastAPI, LangChain, LangGraph, ChromaDB and a Random Forest model.
 - **[Student Performance ML Pipeline](https://github.com/Snehaaa24/MLproj):** End-to-end pipeline with automated best-model selection, deployed as a Flask app on Render. [Live demo](https://mlproj-w0fr.onrender.com)
 - **[Series NLP Analysis](https://github.com/Snehaaa24/series_nlp_analysis):** Web scraping, zero-shot theme classification, a custom text classifier and an NER-based character network.
 - **[Advanced SQL Analysis](https://github.com/Snehaaa24/advanced-sql-analysis):** Business insights from sales data using window functions, segmentation and KPIs in T-SQL.
